@@ -1,0 +1,19 @@
+name: Practice-drill 4
+
+on: 
+  push:
+
+jobs:
+  drill_runner:
+  runs-on: ubuntu-latest
+
+  steps:
+  - name: Start training
+  run: echo "Training started"
+
+  - name: Kobe rep
+  run: echo "One more rep"
+
+  - name: Roshi Wisdom
+  run: echo "Study Hard, Train hard, Eat well, Sleep well, And Don't forget to enjoy life"
+  
