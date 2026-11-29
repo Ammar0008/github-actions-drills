@@ -1,0 +1,24 @@
+name: Practice drill 5
+
+on:
+  push:
+
+jobs:
+  kobe_rep:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: First rep
+      run: echo "Keep showing up"
+
+    - name: Roshi reminder
+      run: echo "Eat well sleep well train hard and dont forget to enjoy life"
+
+    - name: Sun tzu 
+      run: echo "Win simple battles first"
+
+      
+    
+
+    
+  
