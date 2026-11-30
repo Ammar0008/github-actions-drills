@@ -1,0 +1,25 @@
+name: Practice drill 6
+
+on:
+  push:
+
+jobs:
+  action_runner:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Greeting
+      run: echo "Hello Ammar"
+
+    - name: Get repository
+      uses: actions/checkout@v4
+
+    - name: Roshi wisdom
+      run: echo "Train hard,Study hard,Eat well,Sleep well,And dont forget to enjoy life"
+
+    - name: drill
+      run: echo "Practice complete"
+      
+
+    
+    
