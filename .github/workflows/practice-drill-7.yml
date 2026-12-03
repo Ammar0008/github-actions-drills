@@ -5,7 +5,7 @@ on:
 
 jobs:
   settings_runner:
-    runs-on: ubuntu_latest
+    runs-on: ubuntu-latest
 
     steps:
     - name: Greeting day 7 
