@@ -1,0 +1,27 @@
+name: Practise drill 7 
+
+on:
+  push:
+
+jobs:
+  settings_runner:
+    runs-on: ubuntu_latest
+
+    steps:
+    - name: Greeting day 7 
+      run: echo "Day 7 started"
+
+    - name: Checkout actions
+      uses: actions/checkout@v4
+
+      with:
+        fetch-depth: 1
+
+    
+    - name: completed
+      run: echo "Day 7 complete"
+
+      
+       
+
+    
