@@ -1,0 +1,32 @@
+name: Practice drill 8
+
+on:
+  workflow_dispatch:
+
+jobs:
+  manual_runner:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Manual Start
+      run : echo "Started by Button"
+
+    - name: Kobe
+      run: echo "One more rep"
+
+    - name: Chuck Norris
+      run: echo "Streak bends, but not breaks"
+
+    - name: Rocky Balboa
+      run: echo "Missed rounds, but came back again"
+
+    - name: Master Roshi wisdom
+      run: echo "Study hard, Train hard, Eat well,Sleep well,Don't forget to enjoy life"
+
+    - name: Practice Completion 
+      run: echo "Practice Finish"
+      
+
+    
+
+  
