@@ -1,0 +1,28 @@
+name: Practice drill 10
+
+on:
+  workflow_dispatch:
+
+jobs: 
+  file_explorer:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Checkout repository
+      uses: checkout/actions@v4 
+
+    - name: Show current location
+      run: pwd
+
+    - name: Show visible files
+      run: ls
+
+    - name: Show hidden files
+      run: ls -la
+
+    - name: Finish
+      run: echo "Exploration complete"
+      
+    
+
+  
