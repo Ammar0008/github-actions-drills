@@ -1,0 +1,29 @@
+name: Practice Drill 11
+
+on:
+  workflow_dispatch: 
+
+jobs:
+  file_reader:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Checking the repository
+      uses: actions/checkout@v4
+
+    - name: Show current location
+      uses: pwd
+
+    - name: Show files
+      run: ls
+
+    - name: show all types of files
+      run: ls -la
+
+    - name: Read readme
+      run: cat.readme
+
+    - name: Drill finished
+      run: echo "Drill complete"
+
+      
