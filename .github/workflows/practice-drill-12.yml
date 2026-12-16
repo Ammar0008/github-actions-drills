@@ -12,7 +12,7 @@ jobs:
       uses: actions/checkout@v4
 
     - name: Read previous workflow
-      run: cat. github/workflows/practice-drill-11.yml
+      run: cat .github/workflows/practice-drill-11.yml
 
     - name: Workflow finish
       run: echo "Workflow complete"
