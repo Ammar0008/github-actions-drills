@@ -1,0 +1,21 @@
+name: Practice drill-12
+
+on:
+  workflow_dispatch:
+
+jobs:
+  workflow_reader:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Checkout repository
+      uses: actions/checkout@v4
+
+    - name: Read previous workflow
+      run: cat. github/workflows/practice-drill-11.yml
+
+    - name: Workflow finish
+      run: echo "Workflow complete"
+
+      
+  
