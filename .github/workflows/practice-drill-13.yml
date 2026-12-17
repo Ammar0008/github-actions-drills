@@ -1,0 +1,30 @@
+name: Practice drill 13
+
+on:
+  workflow_dispatch:
+
+jobs:
+  graduation_runner:
+    runs-on: ubuntu-latest
+
+    steps: 
+    - name: Checkout repository
+      uses:  actions/checkout@v4
+      with: 
+        fetch-depth: 1
+
+    - name: check location
+      run: pwd
+
+    - name: inspect files
+      run: ls -la
+
+    - name: read README
+      run: cat  README.md
+
+    - name: Graduation complete
+      run: echo "80/20 training completed"
+
+      
+      
+  
